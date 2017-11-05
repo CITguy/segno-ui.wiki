@@ -1,3 +1,22 @@
+> In music, "D.C." (da capo, i.e. "from the top") is a term that instructs the 
+> musician to start over from the beginning of the composition. A similar term is 
+> "D.S." (dal segno, i.e. "from the sign") that works similar except the musicion 
+> begins again from the sign (https://en.wikipedia.org/wiki/File:Music-segno.png), 
+> partway through the composition. 
+> 
+> Dal Segno is a term that embodies how web developers should view their 
+> applications -- iterate without starting over from scratch.  We should use what
+> we've learned to move the "sign" forward allowing for quicker and more focused
+> iteration.
+> 
+> Appropriately, this project is named Segno (i.e. "sign") after "Dal Segno" and 
+> definitions will use "ds" as their prefix.
+>
+> Let's move forward to compose masterpieces.
+>
+> \- CITguy
+
+
 ## Supported Browsers
 
 Essentially, IE11 and evergreen browsers.
