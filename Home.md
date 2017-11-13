@@ -34,6 +34,7 @@ Custom Element Library
 ### Goals
 * Build custom elements with consistent functionality across browsers
 * Build component explorer documentation with interactive demos.
+* Add built-in accessibility, when possible. (See [Using ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques))
 
 ### Design Principles
 * Brang-agnostic (i.e. grayscale)
