@@ -37,11 +37,11 @@ Custom Element Library
 * Add built-in accessibility, when possible. (See [Using ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques))
 
 ### Design Principles
-* Brang-agnostic (i.e. grayscale)
-    * Additional CSS stylesheet needed to apply branding/theme (see Fanfare below)
-* CSS: 
-    * Provides styles to apply to custom elements before they've been upgraded 
-      (also for polyfilled browser support)
+* Brand-agnostic (i.e. grayscale)
+    * Additional CSS stylesheet is needed to apply branding/theme
+* Minimal Styling
+    * Provides minimal CSS styles to apply basic appearance to custom elements, 
+      before they've been upgraded (also for polyfilled browser support)
 
 ### Deliverable Assets
 * Components
@@ -49,24 +49,6 @@ Custom Element Library
     * `segno-ui.min.js` + sourcemap
     * `segno-ui.css`
     * `segno-ui.min.css` + sourcemap
-* Grid
+* Grid (opt-in)
     * `segno-ui-grid.css`
     * `segno-ui-grid.min.css` + sourcemap
-
-
-
-## Fanfare
-Central theme for personal projects.
-
-### Design Principles
-* Professional yet accessible
-* Easy on the eyes
-
-### Usage
-Use in conjunction with SegnoUI and other 3rd party libraries to build modern 
-web applications.
-
-### Assets
-* Minified CSS
-    * reset box-sizing
-    * apply theming/branding on top of grayscale segno-ui.css
