@@ -1,3 +1,8 @@
+**NOTE** - This project is currently archived and it is uncertain if it will ever be unarchived.
+If you're looking for a similar open source web component library, check out `helix-ui` on NPM.
+
+-----
+
 > In music, "D.C." (da capo, i.e. "from the top") is a term that instructs the 
 > musician to start over from the beginning of the composition. A similar term is 
 > "D.S." (dal segno, i.e. "from the sign") that works similar except the musicion 
