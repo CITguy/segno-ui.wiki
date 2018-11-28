@@ -18,23 +18,19 @@
 
 
 ## Supported Browsers
+Modern browsers that support Custom Elements v1 and Shadow DOM v1 APIs.
 
-Essentially, IE11 and evergreen browsers.
-
-IE    | Edge   | Chrome | Safari | Firefox
------ | ------ | ------ | ------ | -------
-11    | Latest | Latest | Latest | Latest
+As of November 2018, this includes Firefox 63+, Chrome, Safari, and Opera.
 
 
 ## SegnoUI
 Custom Element Library
 
-* Component Explorer / Documentation at [segno-ui.com](http://segno-ui.com/)
-
 ### Goals
 * Build custom elements with consistent functionality across browsers
 * Build component explorer documentation with interactive demos.
 * Add built-in accessibility, when possible. (See [Using ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques))
+* Modular consumption (opt-in to as much as you want)
 
 ### Design Principles
 * Brand-agnostic (i.e. grayscale)
@@ -42,13 +38,3 @@ Custom Element Library
 * Minimal Styling
     * Provides minimal CSS styles to apply basic appearance to custom elements, 
       before they've been upgraded (also for polyfilled browser support)
-
-### Deliverable Assets
-* Components
-    * `segno-ui.js`
-    * `segno-ui.min.js` + sourcemap
-    * `segno-ui.css`
-    * `segno-ui.min.css` + sourcemap
-* Grid (opt-in)
-    * `segno-ui-grid.css`
-    * `segno-ui-grid.min.css` + sourcemap
